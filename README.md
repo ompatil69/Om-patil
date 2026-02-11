@@ -32,7 +32,7 @@ I enjoy working on real-world problems where data meets decision-making. From bu
 ## 📫 How to Reach Me
 
 - 💌 Email: [ompatil6948@gmail.com](mailto:ompatil6948@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/om-patil-b094152b9](https://www.linkedin.com/in/www.linkedin.com/in/om-patil-b094152b9/)
+- 💼 LinkedIn: [linkedin.com/in/om-patil-b094152b9](https://www.linkedin.com/in/om-patil-b094152b9/)
 - 🌐 Portfolio (soon): `Coming soon...`
 
 ---
